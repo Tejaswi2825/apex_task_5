@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body onload="showTotal(); updateNavCart();">
+
+<header>
+<nav>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+</nav>
+</header>
+
+<section>
+<h2>Payment</h2>
+
+<p>Total Amount: ₹<span id="payTotal"></span></p>
+
+<h3 id="status"></h3>
+<p>Estimated Delivery Time: 30 mins ⏱️</p>
+
+<button onclick="checkout()">Pay Now</button>
+
+</section>
+
+</body>
+</html>

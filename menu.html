@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body onload="updateNavCart()">
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html" class="cart-link">
+🛒 Cart <span id="navCartCount" class="badge">0</span>
+</a>
+<a href="payment.html">Payment</a>
+</nav>
+</header>
+<section>
+<h2 style="text-align:center">Our Menu</h2>
+<div class="menu-container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+<h3>Pizza</h3>
+<p>₹200</p>
+<button onclick="addToCart('Pizza',200)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<h3>Burger</h3>
+<p>₹150</p>
+<button onclick="addToCart('Burger',150)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg">
+<h3>Pasta</h3>
+<p>₹180</p>
+<button onclick="addToCart('Pasta',180)">Add to Cart</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<h3>Sandwich</h3>
+<p>₹120</p>
+<button onclick="addToCart('Sandwich',120)">Add to Cart</button>
+</div>
+<div class="card">
+<img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg">
+<h3>French Fries</h3>
+<p>₹100</p>
+<button onclick="addToCart('French Fries',100)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307">
+<h3>Cold Drink</h3>
+<p>₹60</p>
+<button onclick="addToCart('Cold Drink',60)">Add to Cart</button>
+</div>
+<div class="card">
+<img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg"> 
+<h3>Chicken Biryani</h3>
+<p>₹250</p>
+<button onclick="addToCart('Chicken Biryani',250)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg">
+<h3>Fried Rice</h3>
+<p>₹130</p>
+<button onclick="addToCart('Fried Rice',130)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg">
+<h3>Ice Cream</h3>
+<p>₹90</p>
+<button onclick="addToCart('Ice Cream',90)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg">
+<h3>Cool Cake</h3>
+<p>₹150</p>
+<button onclick="addToCart('Cool Cake',150)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/3727250/pexels-photo-3727250.jpeg">
+<h3>Milkshake</h3>
+<p>₹110</p>
+<button onclick="addToCart('Milkshake',110)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg">
+<h3>KFC Chicken</h3>
+<p>₹300</p>
+<button onclick="addToCart('KFC Chicken',300)">Add to Cart</button>
+</div>
+</section>
+
+</body>
+</html>
